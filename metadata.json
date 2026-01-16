@@ -1,0 +1,8 @@
+{
+  "name": "trabajando GarageIA - Gestión de Parking",
+  "description": "Sistema profesional de control de ingresos, egresos, abonos y diagnósticos con IA. Optimizado para el mercado argentino.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
